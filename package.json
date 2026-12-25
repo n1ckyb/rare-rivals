@@ -1,0 +1,11 @@
+{
+  "name": "rare-rivals",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test engine.test.js room-domain.test.js room-service.test.js",
+    "build": "node scripts/build.mjs"
+  }
+}
